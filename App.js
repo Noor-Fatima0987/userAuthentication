@@ -18,9 +18,9 @@ function AuthStack() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: Colors.primary500 },
+        headerStyle: { backgroundColor: '#f25ea5ff' },
         headerTintColor: 'white',
-        contentStyle: { backgroundColor: Colors.primary500 },
+        contentStyle: { backgroundColor: '#f25ea5ff' },
       }}
     >
       <Stack.Screen name="Login" component={LoginScreen} />
@@ -36,9 +36,9 @@ function AuthenticatedStack() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: Colors.primary500 },
+        headerStyle: { backgroundColor: '#f25ea5ff'},
         headerTintColor: 'white',
-        contentStyle: { backgroundColor: Colors.primary500 },
+        contentStyle: { backgroundColor: '#f25ea5ff'},
       }}
     >
       <Stack.Screen name="Welcome" component={WelcomeScreen} options={{

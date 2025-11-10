@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Alert, StyleSheet, View } from 'react-native'
 import FlatButton from '../ui/FlatButton'
 import AuthForm from './AuthForm'
-// import { Colors } from '../../constants/styles'
 import { useNavigation } from '@react-navigation/native'
 
 export default function AuthContent({isLogin, onAuthenticate}) {
@@ -86,7 +85,7 @@ const styles = StyleSheet.create({
         marginHorizontal: 32,
         padding: 16,
         borderRadius: 8,
-        backgroundColor: Colors.primary800,
+        backgroundColor: '#a8056fff',
         elevation: 2,
         shadowColor: 'black',
         shadowOffset: { width: 1, height: 1 },

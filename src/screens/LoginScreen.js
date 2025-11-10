@@ -1,9 +1,9 @@
 import AuthContent from '../components/Auth/AuthContent';
 import { Alert } from 'react-native';
-import { login } from '../util/auth';
+import { login } from '../../util/auth';
 import { useState, useContext } from 'react';
 import LoadingOverlay from '../components/ui/LoadingOverlay';
-import { AuthContext } from '../store/auth-context';
+import { AuthContext } from '../../store/context/auth-context';
 
 export default function LoginScreen(){
     const [isAuthenticating, setIsAuthenticating] = useState(false);

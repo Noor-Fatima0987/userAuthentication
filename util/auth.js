@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = "";
+const API_KEY = "AIzaSyD4tfT-Ub6OkWC1afKwO2CYmLjN6_ZtcJw";
 
 
 async function authenticate(mode, email, password) {
