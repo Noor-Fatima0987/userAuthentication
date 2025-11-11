@@ -1,7 +1,7 @@
 import { StyleSheet, View } from "react-native"
 import { useState } from "react"
 import Input from "./Input"
-import Button from "../ui/Button"
+import Button from "../ui/Botton"
 
 
 export default function AuthForm({credentialsAreValid, onSubmit, isLogin}){

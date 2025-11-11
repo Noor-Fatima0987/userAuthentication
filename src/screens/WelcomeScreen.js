@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet } from "react-native";
 import { useContext, useEffect, useState } from 'react';
-import { AuthContext } from '../store/auth-context';
-import Button from '../Components/ui/Button';
+import { AuthContext } from '../../store/context/auth-context';
+import Button from '../components/ui/Botton';
 import axios from 'axios';
 
 export default function WelcomeScreen() {
@@ -24,7 +24,7 @@ export default function WelcomeScreen() {
       })
       .catch((error) => {
         console.error('Error fetching message:', error);
-        setFetchedMessage('❌ Failed to load message');
+        setFetchedMessage(' Failed to load message');
       })
       .finally(() => {
         setIsLoading(false);

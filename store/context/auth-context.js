@@ -25,17 +25,12 @@ function AuthContextProvider({children}){
     function logout(){
         setAuthToken(null);
     }
-
-ac
     const value = {
         token: authToken,
         isAuthenticated: !!authToken,
         authenticate: authenticate,
         logout: logout,
     }
-
-
-
 return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
 
 }

@@ -1,5 +1,4 @@
 import { View, Text, TextInput, StyleSheet } from 'react-native'
-// import { Colors } from '../../constants/styles'
 
 
 export default function Input({ label, keyboardType, onUpdateValue, value, isInvalid, secureTextEntry }) {
@@ -35,16 +34,16 @@ const styles = StyleSheet.create({
         marginBottom: 4,
     },
     labelInvalid: {
-        color: Colors.error500,
+        color: 'white',
     },
     input: {
         paddingVertical: 8,
         paddingHorizontal: 6,
-        backgroundColor: Colors.primary100,
+        backgroundColor: '#f4a5caff',
         borderRadius: 4,
         fontSize: 16,
     },
     inputInvalid: {
-        backgroundColor: Colors.error100,
+        backgroundColor: '#f9beda',
     },
 });
